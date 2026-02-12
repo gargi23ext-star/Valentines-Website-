@@ -1,0 +1,31 @@
+.hero {
+    background: linear-gradient(135deg, #f3c3d6, #f07b5c);
+    padding: 50px 0;
+    text-align: center;
+    position: relative;
+}
+
+.sticker {
+    position: absolute;
+    animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+    0% { transform: translatey(0); }
+    50% { transform: translatey(-10px); }
+    100% { transform: translatey(0); }
+}
+
+.button {
+    background: #ff79c6;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.button:hover {
+    background: #ff48b0;
+}
