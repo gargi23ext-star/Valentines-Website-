@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Will You Be My Valentine Adi? 💕</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Sticker backgrounds -->
+    <div class="background-stickers">
+        <div class="sticker clash-royale">🏰</div>
+        <div class="sticker batman">🦇</div>
+        <div class="sticker batwoman">👩‍🦸</div>
+        <div class="sticker spider-man">🕷️</div>
+        <div class="sticker spider-woman">👩‍🦸‍♀️</div>
+        <div class="sticker cute-heart">💖</div>
+        <div class="sticker cute-star">⭐</div>
+        <div class="sticker cute-sparkle">✨</div>
+        <div class="sticker cute-flower">🌹</div>
+        <div class="sticker cute-gift">🎁</div>
+        <div class="sticker cute-cupid">💘</div>
+        <div class="sticker cute-balloon">🎈</div>
+    </div>
+
+    <div class="container">
+        <div class="card">
+            <h1 class="title">Will You Be My Valentine Adi? 💕</h1>
+            <p class="subtitle">Click your choice below...</p>
+            
+            <div class="buttons-container">
+                <button id="yesButton" class="button yes-button">YES</button>
+                <button id="noButton" class="button no-button">NO</button>
+            </div>
+            
+            <div id="eyeRollContainer" class="eye-roll-message hidden">
+                <p class="eye-roll">🙄 Really? Try again!</p>
+            </div>
+            
+            <div id="successMessage" class="success-message hidden">
+                <p class="success-text">YESSS!!! 🎉 You made me the happiest! 💕</p>
+            </div>
+            
+            <div id="clickCounter" class="click-counter hidden">
+                <p>Clicks: <span id="clickCount">0</span>/4</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Confetti canvas -->
+    <canvas id="confettiCanvas"></canvas>
+
+    <script src="script.js"></script>
+</body>
+</html>
